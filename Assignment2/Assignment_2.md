@@ -1,4 +1,4 @@
-# Assignment 1: R and HPC
+# Assignment 2: R and HPC
 
 Provide your answers in markdown format, in a document named `Lastname_A2.md`. *Include all code used* (in code boxes). Please explain in detail what your code is doing. When you are done please follow the submission instructions at the end.
 
