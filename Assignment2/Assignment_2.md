@@ -25,7 +25,7 @@ Our class has the following grading scheme.
 
 The final grade can be calculated as 
 
-$$ \text{Grade} = 0.3\overline{P} + 0.15\overline{A} + 0.15\overline{G} + 0.4F_P $$
+$$ \text{Grade} = 0.4\overline{P} + 0.15\overline{A} + 0.15\overline{G} + 0.3F_P $$
 
 Where $\overline{P}$ is the average practical grade, $\overline{A}$ is the average assignment grade, $\overline{G}$  is the average peer-grading grade, and $F_P$ the final project grade. The project grade is made up of three components: Picking a topic, worth 5%, a presentation, worth 10%, a final report worth 42.5%, and a final presentation worth another 42.5%. 
 
